@@ -10,3 +10,5 @@ Según el Consejo Profesional de Ciencias Informáticas de la Provincia de Córd
 ·         Personas no graduadas en las profesiones a que se refiere el Artículo 1, como excepción al presente Artículo, y que demuestren fehacientemente pertenecer o haber pertenecido durante el último año a otro Consejo Profesional en Ciencias Informáticas, siempre que cumplan con las condiciones exigidas en el Artículo 1 al 4 de esta Ley.
 ·         Personas no graduadas en las profesiones a que se refiere el Artículo 1, como excepción al presente artículo y por única vez, que acrediten fehacientemente en el artículo siguiente.
 
+Todo profesional contemplado en el articulo 1 y 2 de esta ley y que desee ejercer la profesión deberá presentar su solicitud de inscripción ante el Consejo Profesional de la Provincia de Córdoba.
+
